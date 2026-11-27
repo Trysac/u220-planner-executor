@@ -1,7 +1,6 @@
 # planner-executor
 
-[![PyPI version](https://img.shields.io/pypi/v/trysac-planner-executor)](https://pypi.org/project/trysac-planner-executor/)
-[![License: MIT](https://img.shields.io/pypi/l/trysac-planner-executor)](LICENSE)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 [![CI](https://github.com/Trysac/u220-planner-executor/actions/workflows/ci.yml/badge.svg)](https://github.com/Trysac/u220-planner-executor/actions/workflows/ci.yml)
 
 Planner-executor agent pattern over a text-only LLM port: a validated JSON plan of tool steps, step references, bounded replanning after failures and content-free events
@@ -15,10 +14,12 @@ failure triggers a new plan, with hard bounds on replans and total steps.
 
 ## Install
 
+Not published to PyPI yet. Install it from GitHub:
+
 ```sh
-pip install trysac-planner-executor
+pip install "git+https://github.com/Trysac/u220-planner-executor"
 # or
-uv add trysac-planner-executor
+uv add "git+https://github.com/Trysac/u220-planner-executor"
 ```
 
 Requires Python 3.10 or newer. No runtime dependencies.
